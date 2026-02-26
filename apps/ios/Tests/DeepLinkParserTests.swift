@@ -97,6 +97,21 @@ import Testing
         #expect(DeepLinkParser.parse(url) == nil)
     }
 
+    @Test func parseRemoteLinkWithPathAction() {
+        let url = URL(string: "openclaw://remote/chat")!
+        #expect(DeepLinkParser.parse(url) == .remote(.init(action: .chat)))
+    }
+
+    @Test func parseRemoteLinkWithQueryAction() {
+        let url = URL(string: "openclaw://remote?action=connect")!
+        #expect(DeepLinkParser.parse(url) == .remote(.init(action: .connect)))
+    }
+
+    @Test func parseRemoteLinkRejectsUnknownAction() {
+        let url = URL(string: "openclaw://remote?action=reboot")!
+        #expect(DeepLinkParser.parse(url) == nil)
+    }
+
     @Test func parseGatewaySetupCodeParsesBase64UrlPayload() {
         let payload = #"{"url":"wss://gateway.example.com:443","token":"tok","password":"pw"}"#
         let encoded = Data(payload.utf8)

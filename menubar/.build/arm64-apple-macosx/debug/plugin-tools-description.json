@@ -1,0 +1,915 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.xctest/Contents/MacOS/NotchBarPackageTests",
+      "packagePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar",
+      "productName" : "NotchBarPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.NotchBar-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/sources",
+      "importPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/App/NotchBarApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/EventInjector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/Logger.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/PrivateCGS.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarItemEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Network/NetworkSpeedService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Permissions/PermissionCoordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Settings/SettingsStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/StatusMenuView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "NotchBar",
+      "moduleOutputPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBar.swiftmodule",
+      "objects" : [
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "NotchBar_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "menubar"
+      ],
+      "outputFileMapPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBar.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/App/NotchBarApp.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/EventInjector.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/Logger.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/PrivateCGS.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarController.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarItemEngine.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Network/NetworkSpeedService.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Permissions/PermissionCoordinator.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Settings/SettingsStore.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/SettingsView.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/StatusMenuView.swift"
+      ],
+      "tempsPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NotchBarPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/sources",
+      "importPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBarTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NotchBarPackageTests",
+      "moduleOutputPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBarPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/include/NotchBarPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "menubar"
+      ],
+      "outputFileMapPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBarPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NotchBarTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/sources",
+      "importPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/MenuBarLayoutPlannerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/NetworkSpeedServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NotchBarTests",
+      "moduleOutputPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBarTests.swiftmodule",
+      "objects" : [
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.swift.o",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "menubar"
+      ],
+      "outputFileMapPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules/NotchBarTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/MenuBarLayoutPlannerTests.swift",
+        "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/NetworkSpeedServiceTests.swift"
+      ],
+      "tempsPath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "NotchBar" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "NotchBar",
+      "-package-name",
+      "menubar",
+      "-c",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/App/NotchBarApp.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/EventInjector.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/Logger.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/PrivateCGS.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarController.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarItemEngine.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Network/NetworkSpeedService.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Permissions/PermissionCoordinator.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Settings/SettingsStore.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/SettingsView.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/StatusMenuView.swift",
+      "-I",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "NotchBar_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "menubar",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "NotchBarPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "NotchBarPackageTests",
+      "-package-name",
+      "menubar",
+      "-c",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/include/NotchBarPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "menubar",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "NotchBarTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "NotchBarTests",
+      "-package-name",
+      "menubar",
+      "-c",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/MenuBarLayoutPlannerTests.swift",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/NetworkSpeedServiceTests.swift",
+      "-I",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "menubar",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "NotchBar" : [
+
+    ],
+    "NotchBarPackageTests" : [
+      "NotchBarTests",
+      "NotchBar"
+    ],
+    "NotchBarTests" : [
+      "NotchBar"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar-entitlement.plist"
+    },
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/App/NotchBarApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/EventInjector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/Logger.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/PrivateCGS.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarItemEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Network/NetworkSpeedService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Permissions/PermissionCoordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Settings/SettingsStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/StatusMenuView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/sources"
+    },
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.product/Objects.LinkFileList"
+    },
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/sources"
+    },
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/MenuBarLayoutPlannerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/NetworkSpeedServiceTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/sources"
+    },
+    "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

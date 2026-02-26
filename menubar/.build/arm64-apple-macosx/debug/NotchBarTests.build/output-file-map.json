@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/master.swiftdeps"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/MenuBarLayoutPlannerTests.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/MenuBarLayoutPlannerTests.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBarTests/NetworkSpeedServiceTests.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarTests.build/NetworkSpeedServiceTests.dia"
+  }
+}

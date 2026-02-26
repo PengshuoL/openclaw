@@ -23,6 +23,8 @@ Sources/SessionKey.swift
 Sources/Settings/SettingsNetworkingHelpers.swift
 Sources/Settings/SettingsTab.swift
 Sources/Settings/VoiceWakeWordsSettingsView.swift
+Sources/Remote/RemoteStatusStore.swift
+Sources/Remote/WidgetActionBridge.swift
 Sources/Status/StatusPill.swift
 Sources/Status/VoiceWakeToast.swift
 Sources/Voice/VoiceTab.swift
@@ -55,6 +57,8 @@ Sources/Voice/VoiceWakePreferences.swift
 ../shared/OpenClawKit/Sources/OpenClawKit/DeepLinks.swift
 ../shared/OpenClawKit/Sources/OpenClawKit/JPEGTranscoder.swift
 ../shared/OpenClawKit/Sources/OpenClawKit/NodeError.swift
+../shared/OpenClawKit/Sources/OpenClawKit/RemoteControlShared.swift
+../shared/OpenClawKit/Sources/OpenClawKit/GatewayProtocolCompatibility.swift
 ../shared/OpenClawKit/Sources/OpenClawKit/ScreenCommands.swift
 ../shared/OpenClawKit/Sources/OpenClawKit/StoragePaths.swift
 ../shared/OpenClawKit/Sources/OpenClawKit/SystemCommands.swift

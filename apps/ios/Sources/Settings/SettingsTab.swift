@@ -379,6 +379,27 @@ struct SettingsTab: View {
                         LabeledContent("OpenClaw", value: DeviceInfoHelper.openClawVersionString())
                     }
                 }
+
+                Section("Widget") {
+                    LabeledContent("App Group", value: OpenClawRemoteSharedStore.appGroupIdentifier)
+                    if let snapshot = OpenClawRemoteSharedStore.readSnapshot() {
+                        LabeledContent(
+                            "Last Snapshot",
+                            value: Self.widgetSnapshotTimestampString(ms: snapshot.updatedAtMs))
+                    } else {
+                        LabeledContent("Last Snapshot", value: "No snapshot yet")
+                    }
+                    Text(
+                        "Home/Lock Screen widget reads the shared remote status snapshot. "
+                            + "When gateway state changes, OpenClaw refreshes widget timelines automatically.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                    Text(
+                        "Remote updates prefer APNs silent push + background refresh. "
+                            + "If iOS delays background tasks, open the app once to force a fresh sync.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
             }
             .navigationTitle("Settings")
             .toolbar {
@@ -951,6 +972,12 @@ struct SettingsTab: View {
 
     private static func parseHostPort(from address: String) -> SettingsHostPort? {
         SettingsNetworkingHelpers.parseHostPort(from: address)
+    }
+
+    private static func widgetSnapshotTimestampString(ms: Int) -> String {
+        guard ms > 0 else { return "Unknown" }
+        let date = Date(timeIntervalSince1970: Double(ms) / 1000.0)
+        return date.formatted(date: .abbreviated, time: .standard)
     }
 
     private static func httpURLString(host: String?, port: Int?, fallback: String) -> String {

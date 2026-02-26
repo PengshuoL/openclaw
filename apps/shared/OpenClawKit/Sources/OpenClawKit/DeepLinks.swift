@@ -4,6 +4,21 @@ import Network
 public enum DeepLinkRoute: Sendable, Equatable {
     case agent(AgentDeepLink)
     case gateway(GatewayConnectDeepLink)
+    case remote(RemoteControlDeepLink)
+}
+
+public enum RemoteControlAction: String, Sendable, Codable, Equatable {
+    case chat
+    case connect
+    case disconnect
+}
+
+public struct RemoteControlDeepLink: Sendable, Codable, Equatable {
+    public let action: RemoteControlAction
+
+    public init(action: RemoteControlAction) {
+        self.action = action
+    }
 }
 
 public struct GatewayConnectDeepLink: Codable, Sendable, Equatable {
@@ -177,6 +192,19 @@ public enum DeepLinkParser {
                     tls: tls,
                     token: query["token"],
                     password: query["password"]))
+
+        case "remote":
+            let pathAction = comps.path
+                .split(separator: "/")
+                .first
+                .map { String($0).lowercased() }
+            let queryAction = query["action"]?.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+            guard let rawAction = pathAction ?? queryAction,
+                  let action = RemoteControlAction(rawValue: rawAction)
+            else {
+                return nil
+            }
+            return .remote(.init(action: action))
 
         default:
             return nil

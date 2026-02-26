@@ -21,6 +21,7 @@ final class OpenClawAppDelegate: NSObject, UIApplicationDelegate, @preconcurrenc
     private var backgroundWakeTask: Task<Bool, Never>?
     private var pendingAPNsDeviceToken: Data?
     private var pendingWatchPromptActions: [PendingWatchPromptAction] = []
+    var onRemoteStatusRefresh: (@MainActor (_ reason: String) -> Void)?
 
     weak var appModel: NodeAppModel? {
         didSet {
@@ -91,6 +92,7 @@ final class OpenClawAppDelegate: NSObject, UIApplicationDelegate, @preconcurrenc
             if !handled {
                 self.scheduleBackgroundWakeRefresh(afterSeconds: 90, reason: "silent_push_not_applied")
             }
+            self.onRemoteStatusRefresh?("silent_push")
             completionHandler(handled ? .newData : .noData)
         }
     }
@@ -144,6 +146,9 @@ final class OpenClawAppDelegate: NSObject, UIApplicationDelegate, @preconcurrenc
             task.setTaskCompleted(success: applied)
             self.backgroundWakeLogger.info(
                 "Background wake refresh finished applied=\(applied, privacy: .public)")
+            await MainActor.run {
+                self.onRemoteStatusRefresh?("bg_refresh")
+            }
         }
     }
 
@@ -484,6 +489,7 @@ extension NodeAppModel {
 struct OpenClawApp: App {
     @State private var appModel: NodeAppModel
     @State private var gatewayController: GatewayConnectionController
+    @State private var remoteStatusStore: RemoteStatusStore
     @UIApplicationDelegateAdaptor(OpenClawAppDelegate.self) private var appDelegate
     @Environment(\.scenePhase) private var scenePhase
 
@@ -491,8 +497,13 @@ struct OpenClawApp: App {
         Self.installUncaughtExceptionLogger()
         GatewaySettingsStore.bootstrapPersistence()
         let appModel = NodeAppModel()
+        let gatewayController = GatewayConnectionController(appModel: appModel)
         _appModel = State(initialValue: appModel)
-        _gatewayController = State(initialValue: GatewayConnectionController(appModel: appModel))
+        _gatewayController = State(initialValue: gatewayController)
+        _remoteStatusStore = State(
+            initialValue: RemoteStatusStore(
+                appModel: appModel,
+                gatewayController: gatewayController))
     }
 
     var body: some Scene {
@@ -503,20 +514,36 @@ struct OpenClawApp: App {
                 .environment(self.gatewayController)
                 .task {
                     self.appDelegate.appModel = self.appModel
+                    self.appDelegate.onRemoteStatusRefresh = { [remoteStatusStore = self.remoteStatusStore] reason in
+                        remoteStatusStore.publishSnapshot(reason: reason)
+                    }
+                    self.remoteStatusStore.start()
+                    await self.remoteStatusStore.consumePendingWidgetActionIfNeeded()
                 }
                 .onOpenURL { url in
-                    Task { await self.appModel.handleDeepLink(url: url) }
+                    Task { await self.handleIncomingURL(url) }
                 }
                 .onChange(of: self.scenePhase) { _, newValue in
                     self.appModel.setScenePhase(newValue)
                     self.gatewayController.setScenePhase(newValue)
                     self.appDelegate.scenePhaseChanged(newValue)
+                    self.remoteStatusStore.handleScenePhase(newValue)
                 }
         }
     }
 }
 
 extension OpenClawApp {
+    private func handleIncomingURL(_ url: URL) async {
+        if let route = DeepLinkParser.parse(url),
+           case let .remote(remote) = route
+        {
+            await self.remoteStatusStore.handleRemoteAction(remote.action)
+            return
+        }
+        await self.appModel.handleDeepLink(url: url)
+    }
+
     private static func installUncaughtExceptionLogger() {
         NSLog("OpenClaw: installing uncaught exception handler")
         NSSetUncaughtExceptionHandler { exception in

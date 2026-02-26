@@ -1703,6 +1703,10 @@ extension NodeAppModel {
         ShareGatewayRelaySettings.clearConfig()
         self.showLocalCanvasOnDisconnect()
     }
+
+    func requestOpenChat() {
+        self.openChatRequestID &+= 1
+    }
 }
 
 private extension NodeAppModel {
@@ -2501,6 +2505,8 @@ extension NodeAppModel {
         case let .agent(link):
             await self.handleAgentDeepLink(link, originalURL: url)
         case .gateway:
+            break
+        case .remote:
             break
         }
     }

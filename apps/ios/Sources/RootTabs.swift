@@ -2,9 +2,11 @@ import SwiftUI
 
 struct RootTabs: View {
     @Environment(NodeAppModel.self) private var appModel
+    @Environment(GatewayConnectionController.self) private var gatewayController
     @Environment(VoiceWakeManager.self) private var voiceWake
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage(VoiceWakePreferences.enabledKey) private var voiceWakeEnabled: Bool = false
+    @AppStorage("talk.enabled") private var talkEnabled: Bool = false
     @State private var selectedTab: Int = 0
     @State private var voiceWakeToastText: String?
     @State private var toastDismissTask: Task<Void, Never>?
@@ -30,11 +32,7 @@ struct RootTabs: View {
                 voiceWakeEnabled: self.voiceWakeEnabled,
                 activity: self.statusActivity,
                 onTap: {
-                    if self.gatewayStatus == .connected {
-                        self.showGatewayActions = true
-                    } else {
-                        self.selectedTab = 2
-                    }
+                    self.showGatewayActions = true
                 })
                 .padding(.leading, 10)
                 .safeAreaPadding(.top, 10)
@@ -75,15 +73,42 @@ struct RootTabs: View {
             isPresented: self.$showGatewayActions,
             titleVisibility: .visible)
         {
-            Button("Disconnect", role: .destructive) {
-                self.appModel.disconnectGateway()
+            if self.gatewayStatus == .connected {
+                Button("Disconnect", role: .destructive) {
+                    self.appModel.disconnectGateway()
+                }
+            } else {
+                Button("Connect") {
+                    Task {
+                        await self.connectGatewayFromStatusPill()
+                    }
+                }
+            }
+            Button(self.appModel.talkMode.isEnabled ? "Disable Talk" : "Enable Talk") {
+                let next = !self.appModel.talkMode.isEnabled
+                self.talkEnabled = next
+                self.appModel.setTalkEnabled(next)
+            }
+            Button(self.voiceWakeEnabled ? "Disable Voice Wake" : "Enable Voice Wake") {
+                let next = !self.voiceWakeEnabled
+                self.voiceWakeEnabled = next
+                self.appModel.setVoiceWakeEnabled(next)
             }
             Button("Open Settings") {
                 self.selectedTab = 2
             }
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("Disconnect from the gateway?")
+            Text("Quick actions for connection and voice controls.")
+        }
+    }
+
+    private func connectGatewayFromStatusPill() async {
+        await self.gatewayController.connectLastKnown()
+        if self.appModel.gatewayServerName == nil,
+           let firstGateway = self.gatewayController.gateways.first
+        {
+            _ = await self.gatewayController.connectWithDiagnostics(firstGateway)
         }
     }
 

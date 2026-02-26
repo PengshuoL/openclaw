@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/master.swiftdeps"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBarPackageTests.build/runner.dia"
+  }
+}

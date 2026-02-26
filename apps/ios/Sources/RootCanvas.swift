@@ -264,7 +264,9 @@ struct RootCanvas: View {
 
 private struct CanvasContent: View {
     @Environment(NodeAppModel.self) private var appModel
+    @Environment(GatewayConnectionController.self) private var gatewayController
     @AppStorage("talk.enabled") private var talkEnabled: Bool = false
+    @AppStorage(VoiceWakePreferences.enabledKey) private var voiceWakeEnabledSetting: Bool = false
     @AppStorage("talk.button.enabled") private var talkButtonEnabled: Bool = true
     @State private var showGatewayActions: Bool = false
     var systemColorScheme: ColorScheme
@@ -324,11 +326,7 @@ private struct CanvasContent: View {
                 activity: self.statusActivity,
                 brighten: self.brightenButtons,
                 onTap: {
-                    if self.gatewayStatus == .connected {
-                        self.showGatewayActions = true
-                    } else {
-                        self.openSettings()
-                    }
+                    self.showGatewayActions = true
                 })
                 .padding(.leading, 10)
                 .safeAreaPadding(.top, 10)
@@ -348,15 +346,45 @@ private struct CanvasContent: View {
             isPresented: self.$showGatewayActions,
             titleVisibility: .visible)
         {
-            Button("Disconnect", role: .destructive) {
-                self.appModel.disconnectGateway()
+            if self.gatewayStatus == .connected {
+                Button("Disconnect", role: .destructive) {
+                    self.appModel.disconnectGateway()
+                }
+            } else {
+                Button("Connect") {
+                    Task {
+                        await self.connectGatewayFromStatusPill()
+                    }
+                }
+            }
+            Button(self.appModel.talkMode.isEnabled ? "Disable Talk" : "Enable Talk") {
+                let next = !self.appModel.talkMode.isEnabled
+                self.talkEnabled = next
+                self.appModel.setTalkEnabled(next)
+            }
+            Button(self.voiceWakeEnabledSetting ? "Disable Voice Wake" : "Enable Voice Wake") {
+                let next = !self.voiceWakeEnabledSetting
+                self.voiceWakeEnabledSetting = next
+                self.appModel.setVoiceWakeEnabled(next)
+            }
+            Button("Open Chat") {
+                self.openChat()
             }
             Button("Open Settings") {
                 self.openSettings()
             }
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("Disconnect from the gateway?")
+            Text("Quick actions for connection, voice, and chat.")
+        }
+    }
+
+    private func connectGatewayFromStatusPill() async {
+        await self.gatewayController.connectLastKnown()
+        if self.appModel.gatewayServerName == nil,
+           let firstGateway = self.gatewayController.gateways.first
+        {
+            _ = await self.gatewayController.connectWithDiagnostics(firstGateway)
         }
     }
 

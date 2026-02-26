@@ -67,6 +67,22 @@ pnpm ios:open
 - iPhone node commands in foreground: camera snap/clip, canvas present/navigate/eval/snapshot, screen record, location, contacts, calendar, reminders, photos, motion, local notifications.
 - Share extension deep-link forwarding into the connected gateway session.
 
+## Widget Remote Control (Current)
+
+- Includes `OpenClawWidgetExtension` for Home Screen + Lock Screen (`accessoryRectangular`).
+- Widget reads remote status from App Group `group.ai.openclaw.shared`.
+- Supported widget actions:
+  - connect gateway
+  - disconnect gateway
+  - open chat
+- App processes widget actions when it becomes active and then refreshes widget timeline.
+
+Signing notes:
+
+- `apps/ios/Sources/OpenClaw.entitlements` and `apps/ios/WidgetExtension/OpenClawWidget.entitlements`
+  must both include the same App Group identifier.
+- Use `./scripts/ios-configure-signing.sh` to generate local overrides including widget bundle id/profile.
+
 ## Location Automation Use Case (Testing)
 
 Use this for automation signals ("I moved", "I arrived", "I left"), not as a keep-awake mechanism.

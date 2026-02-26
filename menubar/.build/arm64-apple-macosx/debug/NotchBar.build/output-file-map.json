@@ -1,0 +1,82 @@
+{
+  "": {
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/master.swiftdeps"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/App/NotchBarApp.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NotchBarApp.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/EventInjector.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/EventInjector.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/Logger.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/Logger.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Infrastructure/PrivateCGS.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PrivateCGS.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarController.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarController.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/MenuBar/MenuBarItemEngine.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/MenuBarItemEngine.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Network/NetworkSpeedService.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/NetworkSpeedService.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Permissions/PermissionCoordinator.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/PermissionCoordinator.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/Settings/SettingsStore.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsStore.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/SettingsView.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/SettingsView.dia"
+  },
+  "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/NotchBar/UI/StatusMenuView.swift": {
+    "dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.d",
+    "object": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.swift.o",
+    "swiftmodule": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView~partial.swiftmodule",
+    "swift-dependencies": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.swiftdeps",
+    "diagnostics": "/Users/pengshuoliu/Documents/OpenClaw手机版/menubar/.build/arm64-apple-macosx/debug/NotchBar.build/StatusMenuView.dia"
+  }
+}

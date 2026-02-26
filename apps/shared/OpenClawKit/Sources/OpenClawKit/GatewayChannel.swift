@@ -462,6 +462,9 @@ public actor GatewayChannelActor {
         }
         let payloadData = try self.encoder.encode(payload)
         let ok = try decoder.decode(HelloOk.self, from: payloadData)
+        if let compatibilityError = GatewayProtocolCompatibility.compatibilityError(serverProtocol: ok._protocol) {
+            throw compatibilityError
+        }
         if let tick = ok.policy["tickIntervalMs"]?.value as? Double {
             self.tickIntervalMs = tick
         } else if let tick = ok.policy["tickIntervalMs"]?.value as? Int {
